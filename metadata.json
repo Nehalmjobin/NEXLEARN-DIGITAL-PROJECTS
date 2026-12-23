@@ -1,0 +1,6 @@
+{
+  "name": "NexLearn Digital Products",
+  "description": "Original CBSE study resources, digital templates, and AI productivity kits designed to make learning and productivity simpler.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
